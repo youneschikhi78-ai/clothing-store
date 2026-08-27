@@ -1,6 +1,6 @@
 <%- include('../partials/header', { currentPage: 'home' }) %>
 
-<section class="hero" style="<%= site.hero_image ? 'background-image:url(' + site.hero_image + ')' : '' %>">
+<section class="hero" style="<%= site.hero_image ? 'background-image:url(' + site.hero_image + ');' : '' %>">
   <div class="container hero-content">
     <h1><%= site.hero_title || 'تشكيلات موضة' %></h1>
     <p><%= site.hero_subtitle || '' %></p>
